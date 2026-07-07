@@ -4,7 +4,7 @@ setwd("C:/Users/anaam/OneDrive/Escritorio/UNIR/SEGUNDO AÑO/TFM/Scripts R")
 install.packages("readxl")   # solo la primera vez
 library(readxl)
 
-#CYP2C9 MAF >1%
+#CYP2C9 MAF >1%  ##################################################################################################3
 # Cargar paquetes
 library(dplyr)
 library(readxl)
@@ -43,7 +43,7 @@ resumen_global <- datos %>%
 resumen_global
 
 
-#CYP2D6 MAF >1%
+#CYP2D6 MAF >1% ########################################################################################################
 # Cargar paquetes
 library(dplyr)
 library(readxl)
@@ -81,7 +81,7 @@ resumen_global <- datos %>%
 
 resumen_global
 
-#CYP2D6 MAF <1%
+#CYP2D6 MAF <1% ###########################################################################################################################3
 # Cargar paquetes
 library(dplyr)
 library(readxl)
@@ -119,7 +119,7 @@ resumen_global <- datos %>%
 
 resumen_global
 
-#7.2
+#6.2 
 # Cargar paquetes
 library(readxl)
 library(dplyr)
