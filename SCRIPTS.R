@@ -1,10 +1,12 @@
 
 #Se importa el archivo.
 setwd("C:/Users/anaam/OneDrive/Escritorio/UNIR/SEGUNDO AÑO/TFM/Scripts R")
-install.packages("readxl")   # solo la primera vez
+install.packages("readxl")   
 library(readxl)
 
-#CYP2C9 MAF >1%  ##################################################################################################3
+#3.6.1. Estadísticas descriptivas de las frecuencias poblacionales de cada gen y MAF##########################
+
+#3.6.1.1. Gen CYP2C9 MAF>1% ##################################################################################################3
 # Cargar paquetes
 library(dplyr)
 library(readxl)
@@ -43,7 +45,7 @@ resumen_global <- datos %>%
 resumen_global
 
 
-#CYP2D6 MAF >1% ########################################################################################################
+#3.6.1.2. Gen CYP2D6 MAF >1% ########################################################################################################
 # Cargar paquetes
 library(dplyr)
 library(readxl)
@@ -81,7 +83,7 @@ resumen_global <- datos %>%
 
 resumen_global
 
-#CYP2D6 MAF <1% ###########################################################################################################################3
+#3.6.1.3. Gen CYP2C9 MAF <1%###############################################################333
 # Cargar paquetes
 library(dplyr)
 library(readxl)
@@ -119,7 +121,8 @@ resumen_global <- datos %>%
 
 resumen_global
 
-#6.2 
+#3.6.2. Análisis poblacional individual de cada variante#####################################################
+#3.6.2.1. Gen CYP2C9################################################333
 # Cargar paquetes
 library(readxl)
 library(dplyr)
@@ -171,7 +174,7 @@ resumen_CYP2C9 <- map_dfr(archivos, analizar_variante)
 # Mostrar tabla completa
 print(resumen_CYP2C9, width = Inf)
 
-#CYP2D6
+#3.6.2.2. Gen CYP2D6#################################################################333
 # Cargar paquetes
 library(readxl)
 library(dplyr)
@@ -223,11 +226,9 @@ resumen_CYP2D6 <- map_dfr(archivos, analizar_variante)
 # Mostrar tabla completa
 print(resumen_CYP2D6, n = Inf, width = Inf)
 
-#7.4 
-# 7.4.1 Heatmap CYP2C9
-# =====================================================
-# HEATMAP CYP2C9
-# =====================================================
+#3.6.4. Representaciones gráficas#############################################
+#3.6.4.1. Heatmaps
+#3.6.4.1.1. Gen CYP2C9####################################################
 library(readxl)
 library(dplyr)
 library(ggplot2)
@@ -333,11 +334,7 @@ heatmap_CYP2C9 <- ggplot(
 
 # Mostrar gráfico
 heatmap_CYP2C9
-
-# =====================================================
-# HEATMAP CYP2D6
-# =====================================================
-
+#3.6.4.1.2. Gen CYP2D6########################################33
 library(readxl)
 library(dplyr)
 library(purrr)
@@ -453,11 +450,8 @@ heatmap_CYP2D6 <- ggplot(
 # Mostrar gráfico
 heatmap_CYP2D6
 
-# =====================================================
-# 7.4.2 SCATTER PLOT AlphaMissense vs CADD
-# CYP2C9
-# =====================================================
-
+# 3.6.4.2. Scatter plots##################################
+# 3.6.4.2.1. Gen CYP2C9###################################
 library(readxl)
 library(dplyr)
 library(ggplot2)
@@ -528,10 +522,7 @@ scatter_742 <- ggplot(
 
 scatter_742
 
-# =====================================================
-# 7.4.2 SCATTER PLOT AlphaMissense vs CADD
-# CYP2D6
-# =====================================================
+# 3.6.4.2.2. Gen CYP2D6###################################################33
 library(readxl)
 library(dplyr)
 library(ggplot2)
@@ -606,15 +597,8 @@ scatter_CYP2D6 <- ggplot(
 
 scatter_CYP2D6
 
-##Gráfico de barras para la comparación de predictores proteicos SIFT, PolyPhen-2 y AlphaMissense
 
-# =====================================================
-# GRÁFICOS DE BARRAS
-# Comparación de predictores proteicos:
-# SIFT, PolyPhen-2 y AlphaMissense
-# CYP2C9 y CYP2D6
-# =====================================================
-
+##3.6.4.3. Comparación de predictores funcionales#################################33333
 library(readxl)
 library(dplyr)
 library(tidyr)
@@ -622,9 +606,7 @@ library(ggplot2)
 
 setwd("C:/Users/anaam/OneDrive/Escritorio/UNIR/SEGUNDO AÑO/TFM/Scripts R")
 
-# =====================================================
-# 1. CYP2C9
-# =====================================================
+# 3.6.4.3.1 Gen CYP2C9##############################3333
 
 datos_CYP2C9 <- read_excel("CYP2C9_predictores_corregido.xlsx")
 
@@ -682,9 +664,7 @@ grafico_barras_CYP2C9 <- ggplot(
 grafico_barras_CYP2C9
 
 
-# =====================================================
-# 2. CYP2D6
-# =====================================================
+#3.6.4.3.2Gen CYP2D6###################################################33
 
 datos_CYP2D6 <- read_excel("CYP2D6.xlsx")
 
@@ -741,13 +721,7 @@ grafico_barras_CYP2D6 <- ggplot(
 
 grafico_barras_CYP2D6
 
-# =====================================================
-# 7.4.4 GRÁFICO DE CLASIFICACIÓN POR RELEVANCIA FARMACOGENÓMICA
-# CYP2C9 y CYP2D6
-# =====================================================
-# =====================================================
-# 7.4.4 CLASIFICACIÓN POR RELEVANCIA FARMACOGENÓMICA
-# =====================================================
+#3.6.4.4. Clasificación farmacogenómica###################################3
 
 library(dplyr)
 library(ggplot2)
